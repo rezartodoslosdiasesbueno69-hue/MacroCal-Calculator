@@ -1,0 +1,232 @@
+/* ================================================== */
+/* CONFIGURACIÓN GENERAL                              */
+/* ================================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    background-color: #aaf0d1; 
+}
+
+.oculto {
+    display: none !important; 
+}
+
+/* ================================================== */
+/* ESTILOS INTERFAZ 1 (FORMULARIO)                    */
+/* ================================================== */
+.contenedor-formulario {
+    background-color: #aaf0d1; 
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contenedor-formulario h2 {
+    color: #8db600; 
+    text-align: center;
+    margin-top: 0;
+}
+
+.contenedor-formulario > p {
+    color: #000000; 
+    text-align: center;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #000000; 
+}
+
+.contenedor-formulario input[type="number"], 
+.contenedor-formulario select {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 2px solid #000000;
+    border-radius: 4px;
+    background-color: #fffdd0; 
+    color: #000000; 
+    font-size: 16px;
+}
+
+.contenedor-formulario button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid #000000;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #e34234; 
+    color: #000000; 
+}
+
+/* ================================================== */
+/* NUEVOS ESTILOS INTERFAZ 2 (RESULTADOS)             */
+/* ================================================== */
+.contenedor-resultados {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    background-color: #fffdd0; 
+}
+
+.titulo-pagina {
+    color: #8db600; 
+    text-align: center;
+    margin-top: 0;
+    font-size: 32px;
+}
+
+.texto-resultados {
+    font-size: 20px; 
+    font-weight: bold;
+    color: #000000; 
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#recuadro-calorias {
+    background-color: #ff7f50; 
+    color: #000000; 
+    width: 200px;
+    margin: 0 auto 25px auto; 
+    padding: 15px;
+    text-align: center;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#macros-contenedor {
+    display: flex;
+    justify-content: space-between; 
+    gap: 10px; 
+    margin-bottom: 25px;
+}
+
+.caja-macro {
+    flex: 1; 
+    padding: 12px 5px;
+    text-align: center;
+    border: 1px solid #000000; 
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #000000; 
+}
+
+#caja-proteinas {
+    background-color: #fdfd96; 
+}
+
+#caja-grasas {
+    background-color: #f5f5dc; 
+}
+
+#caja-carbohidratos {
+    background-color: #f0f8ff; 
+}
+
+.texto-alimentos-titulo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+#recuadro-alimentos-menta {
+    background-color: #aaf0d1; 
+    border: 2px solid #000000;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.fila-alimento {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15); 
+}
+
+.fila-alimento:last-child {
+    border-bottom: none; 
+}
+
+.nombre-alimento {
+    color: #000000;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Contenedor vertical para agrupar imagen y enlace del producto de forma ordenada */
+.bloque-tienda {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.foto-alimento {
+    width: 50px;       
+    height: 50px;      
+    border-radius: 4px; 
+    object-fit: cover;  
+    border: 1px solid #000000; 
+}
+
+/* Estilo para los hipervínculos de compra de afiliados */
+.bloque-tienda a {
+    font-size: 11px;
+    color: #e34234; 
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.bloque-tienda a:hover {
+    color: #000000; 
+    text-decoration: underline;
+}
+
+#btn-volver {
+    width: 100%;
+    padding: 12px;
+    background-color: #ffffff;
+    color: #000000;
+    border: 2px solid #000000;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+/* ================================================== */
+/* ESTILOS DEL AVISO DE AFILIACIÓN (FOOTER)           */
+/* ================================================== */
+.aviso-afiliacion {
+    max-width: 600px;
+    margin: 30px auto 0 auto;
+    padding: 0 10px;
+    text-align: center;
+}
+
+.aviso-afiliacion p {
+    font-size: 11px;
+    color: #666666;
+    line-height: 1.5;
+    margin: 0;
+}
